@@ -208,7 +208,7 @@ export default function HomePageContent() {
       <section className="hero" id="home" aria-label="Welcome to My Chief">
         {slides.map((slide, index) => (
           <div className={`hero__slide${activeSlide === index ? " is-active" : ""}`} key={index} aria-hidden={activeSlide !== index}>
-            <Image className="hero__image" src={slide.image} alt="" fill loading={index === 0 ? "eager" : "lazy"} sizes="100vw" />
+            <Image className="hero__image" src={slide.image} alt="" fill loading={index === 0 ? "eager" : "lazy"} fetchPriority={index === 0 ? "high" : undefined} sizes="100vw" />
             <div className="hero__shade" />
             <div className="hero__content" key={activeSlide === index ? index : `hidden-${index}`}>
               <span className="hero__eyebrow">{slide.eyebrow}</span>
