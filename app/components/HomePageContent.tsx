@@ -324,7 +324,7 @@ export default function HomePageContent() {
       <section className="gallery section" id="gallery">
         <div className="container">
           <SectionTitle script="Little moments, lovely meals" title="Gallery" />
-          <div className="gallery-grid">{gallery.map((item, index) => <a className={`gallery-tile gallery-tile--${index + 1} reveal`} href={item.image.src} target="_blank" rel="noreferrer" key={item.label} aria-label={`Open photo: ${item.label}`}><Image src={item.image} alt={item.label} fill sizes="(max-width: 600px) 50vw, 25vw" /><span><ArrowUpRight size={19} /></span></a>)}</div>
+          <div className="gallery-grid">{gallery.map((item, index) => <div className={`gallery-tile gallery-tile--${index + 1} reveal`} key={item.label}><Image src={item.image} alt={item.label} fill sizes="(max-width: 600px) 50vw, 25vw" /></div>)}</div>
         </div>
       </section>
 
