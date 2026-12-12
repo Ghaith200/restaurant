@@ -1,0 +1,19 @@
+# My Chief
+
+> My Chief is a neighbourhood restaurant for freshly made food, thoughtful ingredients, and meals best enjoyed together.
+
+## Website
+
+- Homepage: https://mychief.com/
+- Our story: https://mychief.com/#story
+- Specials: https://mychief.com/#specials
+- Menu: https://mychief.com/#menu
+- Reservations: https://mychief.com/#reservation
+- Our chefs: https://mychief.com/#chefs
+- Journal: https://mychief.com/#journal
+- Gallery: https://mychief.com/#gallery
+
+## Contact
+
+- Email: hello@mychief.com
+- Phone: +1 800 234 5678
