@@ -1,4 +1,0 @@
-http://player.vimeo.com/video/ | Request failed after retries
-https://player.vimeo.com/video/%id%?autoplay=1 | Request failed after retries
-https://quomodosoft.com/hqdefault.jpg | Request failed after retries
-https://quomodosoft.com/html/dawat/demo/img/owl.video.play.png | Request failed after retries
